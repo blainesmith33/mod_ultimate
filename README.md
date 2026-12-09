@@ -16,6 +16,6 @@ A character outside a major Horde or Alliance faction's normal allegiance should
 
 ## Project status
 
-The project is at bootstrap and static-discovery stage. Functioning Vanilla, Worgoblin, ARAC, and Faction Free deployments are reference systems for evidence and behavioral validation; they are not dependencies to be copied or stacked blindly.
+The project is at bootstrap and static-discovery stage. This branch contains only documentation; no module source, SQL migrations or tests are tracked. Functioning Vanilla, Worgoblin, ARAC, and Faction Free deployments are reference systems for evidence and behavioral validation; they are not dependencies to be copied or stacked blindly.
 
 All substantive ChatGPT-to-Codex and Codex-to-ChatGPT coordination is governed through the private `blainesmith33/governed_artifact_continuity_protocol` Git repository.
